@@ -18,7 +18,7 @@ There are two places you might need to add this if you are having issues:
 
 ## Your IDE
 ### IntelliJ
-There will be a screenshot here
+[[images/compilerparameters.png]]
 
 
 Further reading about -parameters: 
